@@ -62,10 +62,7 @@ I will explain each function above, below. Please note that all the functions ab
 
 The methods above also pass in some parameters, named above in the example. Most are self-explanatory, but the interesting ones I will list here:
 
-- ```String identifier``` is the session's identifier, which is the address and port of the client combined. For example, this could be the client address of a client connecting from localhost:
-
-```127.0.0.1:5543```
-
+- ```String identifier``` is the session's identifier, which is the address and port of the client combined. For example, this could be the client address of a client connecting from localhost: ```127.0.0.1:5543```
 
 ## Ok, that's the interface, but how do I start the server?
 
