@@ -6,7 +6,7 @@ This tutorial assumes you have the JRakLib JAR in your compile and runtime class
 
 In order to use the library, you must create a class that implements the interface ```net.beaconpe.jraklib.server.ServerInstance```. An example is shown below:
 
-```
+```java
 import net.beaconpe.jraklib.protocol.EncapsulatedPacket;
 import net.beaconpe.jraklib.server.ServerInstance;
 
@@ -67,7 +67,7 @@ The methods above also pass in some parameters, named above in the example. Most
 ## Ok, that's the interface, but how do I start the server?
 
 Good point! Here is a better example of the interface:
-```
+```java
 import net.beaconpe.jraklib.Logger;
 import net.beaconpe.jraklib.protocol.EncapsulatedPacket;
 import net.beaconpe.jraklib.server.JRakLibServer;
