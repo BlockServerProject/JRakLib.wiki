@@ -157,7 +157,7 @@ Now this server does things! But, in order to handle packets you must use the Se
  
 Now, lets finish our example class by making it work:
 
-```
+```java
 import net.beaconpe.jraklib.Logger;
 import net.beaconpe.jraklib.protocol.EncapsulatedPacket;
 import net.beaconpe.jraklib.server.JRakLibServer;
@@ -254,7 +254,7 @@ And there you go! A fully functioning JRakLib ServerInstance. The class could us
 
 In order to send packets, you need to wrap them into EncapsulatedPackets. An example way to send a packet is here:
 
-```
+```java
 public void sendPacket(byte[] packetBuffer, String identifier) {
     EncapsulatedPacket pkt = new EncapsulatedPacket();
     pkt.messageIndex = 0;
@@ -266,7 +266,7 @@ public void sendPacket(byte[] packetBuffer, String identifier) {
 
 You may be wondering why the last argument is zero with an bitwise OR and PRIORITY_NORMAL. The first zero is if the packet has the flag NEED_ACK. Unless you understand what it is, just leave that part as zero. The next flag after the OR is the priority of the packet. You can specify flags for the packet, such as if it is very important and it is to be handled immediately instead of being placed in a queue to be sent/handled. Here is an updated method that allows that:
 
-```
+```java
 public void sendPacket(byte[] packetBuffer, String identifier, boolean immediate) {
     EncapsulatedPacket pkt = new EncapsulatedPacket();
     pkt.messageIndex = 0;
